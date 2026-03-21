@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TK Portal | Landverse Style</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <aside id="sideMenu" class="side-menu" aria-hidden="true">
+      <div class="side-header">
+        <h2>LANDVERSE</h2>
+        <button id="closeMenuBtn" class="icon-btn" aria-label="Fechar menu">✕</button>
+      </div>
+      <div class="menu-block">
+        <p class="menu-title">Conteúdo</p>
+        <a href="#news">📰 Notícias</a>
+        <a href="#events">🎉 Eventos</a>
+      </div>
+      <div class="menu-block">
+        <p class="menu-title">Midgard Control</p>
+        <a href="#hero">⬇️ Download</a>
+        <a href="#market">💎 Top-Up</a>
+        <a href="#hero">🎒 Inventário</a>
+      </div>
+      <div class="menu-block">
+        <p class="menu-title">Ragnarok DB</p>
+        <a href="#guide">🗺️ Mapa do Mundo</a>
+        <a href="#ranking">🏆 Player Ranking</a>
+        <a href="#guide">🐾 Companion</a>
+        <a href="#guide">👹 Monster Database</a>
+        <a href="#guide">⚔️ Item Database</a>
+      </div>
+    </aside>
+    <div id="menuBackdrop" class="menu-backdrop" hidden></div>
+
+    <header class="topbar">
+      <div class="brand">MAXION</div>
+      <button id="navToggle" class="icon-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+      <nav class="main-nav" aria-label="Menu principal">
+        <a href="#news">News</a>
+        <a href="#events">Events</a>
+        <a href="#market">Top-Up</a>
+        <a href="#market">Marketplace</a>
+      </nav>
+      <div class="top-actions">
+        <a class="discord-link" href="#footer">Discord</a>
+        <button id="loginBtn" class="login-pill">Log-in</button>
+        <a href="#hero">Download</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <img
+          class="hero-bg"
+          src="https://images.unsplash.com/photo-1518709594023-6eab9bab7b23?auto=format&fit=crop&w=2000&q=80"
+          alt="Cenário fantástico"
+        />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <img
+            id="mainLogo"
+            class="main-logo"
+            src="ChatGPT Image Mar 10, 2026, 10_10_07 AM.png"
+            alt="Logo TK"
+          />
+          <p>Elevate your memories and enter a new era.</p>
+          <div class="hero-buttons">
+            <button class="cta-sign">Landverse Sign-Up</button>
+            <button class="cta-dark" id="googleLoginBtn">Google API</button>
+            <button class="cta-dark" id="steamLoginBtn">Steam API</button>
+          </div>
+          <form id="preRegisterForm" class="pre-register-inline">
+            <input id="nick" name="nick" placeholder="Seu nick" required />
+            <input id="email" name="email" type="email" placeholder="E-mail" required />
+            <button type="submit">Pré-registro</button>
+          </form>
+          <p id="preRegisterMessage" class="status"></p>
+        </div>
+      </section>
+
+      <section class="news-section" id="news">
+        <h2>NEWS</h2>
+        <div id="updatesList" class="news-grid"></div>
+      </section>
+
+      <section class="news-section" id="events">
+        <h2>EVENTS</h2>
+        <div id="eventsList" class="news-grid"></div>
+      </section>
+
+      <section class="market-section" id="market">
+        <div class="market-copy">
+          <p>Blockchain</p>
+          <h2>Marketplace</h2>
+          <p>Safely trade your in-game treasures, no more scam worries.</p>
+          <button class="market-btn">Marketplace Hub ↗</button>
+          <p id="loginMessage" class="status"></p>
+        </div>
+        <img
+          src="https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=1200&q=80"
+          alt="Marketplace visual"
+        />
+      </section>
+
+      <section class="guide-section" id="guide">
+        <img
+          class="guide-character"
+          src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=700&q=80"
+          alt="Companion"
+        />
+        <article>
+          <h3>How to</h3>
+          <ul>
+            <li><span>01</span> Setup e instalação no PC</li>
+            <li><span>02</span> Get ready to start</li>
+            <li><span>03</span> Central marketplace</li>
+            <li><span>04</span> Moonstone shop</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Game Info</h3>
+          <ul>
+            <li><span>01</span> All-in-one starter guide</li>
+            <li><span>02</span> Character evolution guide</li>
+            <li><span>03</span> Monster dropped items</li>
+            <li><span>04</span> Automatic play system</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="ranking" id="ranking">
+        <h2>Player Ranking</h2>
+        <ol id="rankingList"></ol>
+      </section>
+    </main>
+
+    <footer id="footer">
+      <p><strong>GRAVITY</strong> x <strong>MAXION</strong></p>
+      <p>Customer Support | Privacy Policy | Terms and Conditions</p>
+      <p>© <span id="year"></span> TK Portal</p>
+    </footer>
+
+    <button id="supportBubble" class="support-bubble">ROL Support</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
